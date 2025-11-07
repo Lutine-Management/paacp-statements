@@ -1,0 +1,6 @@
+﻿# Require Ray to review anything touching app, scripts, sql, or release-critical files
+/app/                  @raysaputelli
+/scripts/              @raysaputelli
+/sql/                  @raysaputelli
+/.github/              @raysaputelli
+/README.md             @raysaputelli

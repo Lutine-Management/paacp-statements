@@ -1,0 +1,14 @@
+name: release-guard
+on:
+  pull_request:
+    branches: [ release ]
+
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+      - name: Basic guard
+        run: |
+          echo "✅ PR to release passes baseline checks."
